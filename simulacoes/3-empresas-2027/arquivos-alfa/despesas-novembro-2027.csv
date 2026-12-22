@@ -1,0 +1,17 @@
+Competência;Vencimento;Situação;Descrição;Categoria;Fornecedor;CNPJ/CPF;Documento;Valor
+01/11/2027;10/11/2027;Pendente;Aluguel do galpão e escritório - novembro/2027;Aluguel e condomínio;PRADO EMPREENDIMENTOS IMOBILIARIOS LTDA;31000000000115;DESP-001;7500,00
+05/11/2027;18/11/2027;Pendente;Energia elétrica - CPFL;Água, luz, telefone e internet;CPFL PAULISTA;31007919000130;DESP-002;2380,40
+01/11/2027;15/11/2027;Pendente;Links de internet redundantes da central;Água, luz, telefone e internet;VIVO EMPRESAS;31015838000182;DESP-003;1890,00
+01/11/2027;15/11/2027;Pendente;Telefonia e chips 4G dos comunicadores;Água, luz, telefone e internet;CLARO SA;31023757000124;DESP-004;2240,00
+05/11/2027;22/11/2027;Pendente;Água e esgoto - DAERP;Água, luz, telefone e internet;DAERP;31031676000176;DESP-005;310,60
+01/11/2027;08/11/2027;Pendente;Licença da plataforma de monitoramento;Software e assinaturas;SIGMA SOFTWARE DE MONITORAMENTO LTDA;31039595000112;DESP-006;3600,00
+01/11/2027;08/11/2027;Pendente;Sistema de gestão (ERP) e nuvem;Software e assinaturas;NUVEM GESTAO LTDA;31047514000126;DESP-007;690,00
+30/11/2027;30/11/2027;Pendente;Combustível da frota (cartão frota);Combustível e transporte;TICKET LOG;31055433000178;DESP-008;5200,00
+12/11/2027;22/11/2027;Pendente;Manutenção dos veículos;Manutenção;AUTO CENTER RIBEIRAO LTDA;31063352000110;DESP-009;2150,00
+01/11/2027;10/11/2027;Pendente;Honorários contábeis - novembro/2027;Honorários contábeis e jurídicos;ESCRITORIO CONTABIL MODELO LTDA;31071271000161;DESP-010;3200,00
+03/11/2027;10/11/2027;Pendente;Marketing digital e anúncios;Marketing e publicidade;AGENCIA PIXEL LTDA;31079190000108;DESP-011;2500,00
+08/11/2027;23/11/2027;Pendente;Uniformes e EPIs da equipe técnica;Material de escritório e limpeza;EPI SEGURO LTDA;31087109000131;DESP-012;1180,00
+11/11/2027;11/11/2027;Pendente;Material de escritório e limpeza;Material de escritório e limpeza;PAPELARIA CENTRAL LTDA;31095028000183;DESP-013;640,00
+28/11/2027;28/11/2027;Pendente;Vale-transporte de novembro;Vale-transporte e benefícios;TRANSERP;31102947000137;DESP-014;3000,00
+28/11/2027;28/11/2027;Pendente;Vale-refeição de novembro;Vale-transporte e benefícios;ALELO;31110866000189;DESP-015;5748,40
+15/11/2027;15/11/2027;Pendente;Seguro dos veículos (parcela);Seguros;PORTO SEGURO;31118785000125;DESP-016;1240,00

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFSe xmlns="http://www.sped.fazenda.gov.br/nfse" versao="1.00"><infNFSe Id="NFS35435420418277530001520000000000824">
+<xLocEmi>Ribeirao Preto</xLocEmi><nNFSe>824</nNFSe><dhProc>2027-11-22T17:00:00-03:00</dhProc>
+<emit><CNPJ>41827753000152</CNPJ><IM>1234567</IM><xNome>ALFA E OMEGA SEGURANCA ELETRONICA LTDA</xNome></emit>
+<valores><vLiq>860.00</vLiq></valores>
+<DPS versao="1.00"><infDPS Id="DPS824"><dhEmi>2027-11-22T17:00:00-03:00</dhEmi><dCompet>2027-11-22</dCompet>
+<prest><CNPJ>41827753000152</CNPJ><regTrib><opSimpNac>3</opSimpNac></regTrib></prest>
+<toma><CNPJ>20182137000111</CNPJ><xNome>CONDOMINIO PARQUE DOS IPES</xNome></toma>
+<serv><cServ><cTribNac>070201</cTribNac><xDescServ>Orçamento nº 24: 1 x Instalação de sistema de alarme (central e sensores)</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>860.00</vServ></vServPrest></valores></infDPS></DPS>
+</infNFSe></NFSe>

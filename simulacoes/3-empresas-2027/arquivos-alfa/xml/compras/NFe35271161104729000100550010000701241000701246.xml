@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe><infNFe Id="NFe35271161104729000100550010000701241000701246" versao="4.00">
+<ide><cUF>35</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>70124</nNF><dhEmi>2027-11-05T10:00:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+<emit><CNPJ>61104729000100</CNPJ><xNome>HIKVISION DISTRIBUIDORA PAULISTA LTDA</xNome><enderEmit><xLgr>Av. Industrial</xLgr><nro>100</nro><xBairro>Centro</xBairro><xMun>Sao Paulo</xMun><UF>SP</UF><CEP>04001000</CEP></enderEmit><IE>110220330440</IE><CRT>3</CRT></emit>
+<dest><CNPJ>41827753000152</CNPJ><xNome>ALFA E OMEGA SEGURANCA ELETRONICA LTDA</xNome></dest>
+<det nItem="1"><prod><cProd>CAM-DM4</cProd><cEAN>SEM GTIN</cEAN><xProd>CAMERA IP 4MP DOME POE</xProd><NCM>85258929</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>14.0000</qCom><vUnCom>274.1200000000</vUnCom><vProd>3837.68</vProd><indTot>1</indTot></prod><imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>3837.68</vBC><pICMS>18.00</pICMS><vICMS>690.78</vICMS></ICMS00></ICMS><IBSCBS><CST>000</CST><cClassTrib>000001</cClassTrib><gIBSCBS><vBC>3146.90</vBC><gIBSUF><pIBSUF>0.05</pIBSUF><vIBSUF>1.57</vIBSUF></gIBSUF><gIBSMun><pIBSMun>0.05</pIBSMun><vIBSMun>1.58</vIBSMun></gIBSMun><vIBS>3.15</vIBS><gCBS><pCBS>10.40</pCBS><vCBS>327.28</vCBS></gCBS></gIBSCBS></IBSCBS></imposto></det>
+<total><ICMSTot><vBC>3837.68</vBC><vICMS>690.78</vICMS><vProd>3837.68</vProd><vNF>4168.11</vNF></ICMSTot><IBSCBSTot><vBCIBSCBS>3146.90</vBCIBSCBS><gIBS><vIBS>3.15</vIBS></gIBS><gCBS><vCBS>327.28</vCBS></gCBS></IBSCBSTot></total>
+<cobr><fat><nFat>70124</nFat><vOrig>4168.11</vOrig><vLiq>4168.11</vLiq></fat><dup><nDup>001</nDup><dVenc>2027-12-03</dVenc><vDup>2084.05</vDup></dup><dup><nDup>002</nDup><dVenc>2027-12-31</dVenc><vDup>2084.06</vDup></dup></cobr><pag><detPag><tPag>15</tPag><vPag>4168.11</vPag></detPag></pag>
+</infNFe></NFe></nfeProc>
