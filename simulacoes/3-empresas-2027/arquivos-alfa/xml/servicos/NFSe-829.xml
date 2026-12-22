@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFSe xmlns="http://www.sped.fazenda.gov.br/nfse" versao="1.00"><infNFSe Id="NFS35435420418277530001520000000000829">
+<xLocEmi>Ribeirao Preto</xLocEmi><nNFSe>829</nNFSe><dhProc>2027-11-29T17:00:00-03:00</dhProc>
+<emit><CNPJ>41827753000152</CNPJ><IM>1234567</IM><xNome>ALFA E OMEGA SEGURANCA ELETRONICA LTDA</xNome></emit>
+<valores><vLiq>520.00</vLiq></valores>
+<DPS versao="1.00"><infDPS Id="DPS829"><dhEmi>2027-11-29T17:00:00-03:00</dhEmi><dCompet>2027-11-29</dCompet>
+<prest><CNPJ>41827753000152</CNPJ><regTrib><opSimpNac>3</opSimpNac></regTrib></prest>
+<toma><CPF>29808101690</CPF><xNome>JULIANA SOUZA SANTOS</xNome></toma>
+<serv><cServ><cTribNac>070201</cTribNac><xDescServ>Orçamento nº 29: 1 x Instalação de controle de acesso</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>520.00</vServ></vServPrest></valores></infDPS></DPS>
+</infNFSe></NFSe>

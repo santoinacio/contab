@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFSe xmlns="http://www.sped.fazenda.gov.br/nfse" versao="1.00"><infNFSe Id="NFS35435420418277530001520000000000810">
+<xLocEmi>Ribeirao Preto</xLocEmi><nNFSe>810</nNFSe><dhProc>2027-11-12T17:00:00-03:00</dhProc>
+<emit><CNPJ>41827753000152</CNPJ><IM>1234567</IM><xNome>ALFA E OMEGA SEGURANCA ELETRONICA LTDA</xNome></emit>
+<valores><vLiq>4240.00</vLiq></valores>
+<DPS versao="1.00"><infDPS Id="DPS810"><dhEmi>2027-11-12T17:00:00-03:00</dhEmi><dCompet>2027-11-12</dCompet>
+<prest><CNPJ>41827753000152</CNPJ><regTrib><opSimpNac>3</opSimpNac></regTrib></prest>
+<toma><CPF>50845606514</CPF><xNome>PATRICIA SOUZA CARVALHO</xNome></toma>
+<serv><cServ><cTribNac>070201</cTribNac><xDescServ>Orçamento nº 10: 120 x Instalação de cerca elétrica (por metro linear)</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>4240.00</vServ></vServPrest></valores></infDPS></DPS>
+</infNFSe></NFSe>

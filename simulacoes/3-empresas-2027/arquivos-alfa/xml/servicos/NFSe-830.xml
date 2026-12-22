@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFSe xmlns="http://www.sped.fazenda.gov.br/nfse" versao="1.00"><infNFSe Id="NFS35435420418277530001520000000000830">
+<xLocEmi>Ribeirao Preto</xLocEmi><nNFSe>830</nNFSe><dhProc>2027-11-29T17:00:00-03:00</dhProc>
+<emit><CNPJ>41827753000152</CNPJ><IM>1234567</IM><xNome>ALFA E OMEGA SEGURANCA ELETRONICA LTDA</xNome></emit>
+<valores><vLiq>2190.00</vLiq></valores>
+<DPS versao="1.00"><infDPS Id="DPS830"><dhEmi>2027-11-29T17:00:00-03:00</dhEmi><dCompet>2027-11-29</dCompet>
+<prest><CNPJ>41827753000152</CNPJ><regTrib><opSimpNac>3</opSimpNac></regTrib></prest>
+<toma><CPF>18337660910</CPF><xNome>CAMILA OLIVEIRA PEREIRA</xNome></toma>
+<serv><cServ><cTribNac>070201</cTribNac><xDescServ>Orçamento nº 30: 5 x Instalação de câmera IP (por ponto) + 1 x Configuração de gravador e acesso remoto</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>2190.00</vServ></vServPrest></valores></infDPS></DPS>
+</infNFSe></NFSe>

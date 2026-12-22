@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFSe xmlns="http://www.sped.fazenda.gov.br/nfse" versao="1.00"><infNFSe Id="NFS35435420418277530001520000000000803">
+<xLocEmi>Ribeirao Preto</xLocEmi><nNFSe>803</nNFSe><dhProc>2027-11-10T17:00:00-03:00</dhProc>
+<emit><CNPJ>41827753000152</CNPJ><IM>1234567</IM><xNome>ALFA E OMEGA SEGURANCA ELETRONICA LTDA</xNome></emit>
+<valores><vLiq>2600.00</vLiq></valores>
+<DPS versao="1.00"><infDPS Id="DPS803"><dhEmi>2027-11-10T17:00:00-03:00</dhEmi><dCompet>2027-11-10</dCompet>
+<prest><CNPJ>41827753000152</CNPJ><regTrib><opSimpNac>3</opSimpNac></regTrib></prest>
+<toma><CNPJ>20015838000166</CNPJ><xNome>CLINICA SAO LUCAS LTDA</xNome></toma>
+<serv><cServ><cTribNac>070201</cTribNac><xDescServ>Orçamento nº 3: 6 x Instalação de câmera IP (por ponto) + 1 x Configuração de gravador e acesso remoto</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>2600.00</vServ></vServPrest></valores></infDPS></DPS>
+</infNFSe></NFSe>
